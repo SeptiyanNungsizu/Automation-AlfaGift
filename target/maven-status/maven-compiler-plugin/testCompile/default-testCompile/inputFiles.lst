@@ -1,0 +1,7 @@
+/home/haedaraf/mobile-automation/src/test/java/base/BaseTest.java
+/home/haedaraf/mobile-automation/src/test/java/hooks/Hooks.java
+/home/haedaraf/mobile-automation/src/test/java/stepdefinitions/LoginSteps.java
+/home/haedaraf/mobile-automation/src/test/java/stepdefinitions/LogoutSteps.java
+/home/haedaraf/mobile-automation/src/test/java/pages/LogoutPage.java
+/home/haedaraf/mobile-automation/src/test/java/pages/LoginPage.java
+/home/haedaraf/mobile-automation/src/test/java/runner/TestRunner.java
